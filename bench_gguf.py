@@ -1106,7 +1106,6 @@ def run_terminal_bench(server, args) -> dict:
                              "resolved rate",
                 "secs": round(time.time() - t0, 1)}
     except Exception as e:
-        # NOTE: this error dict must include "manual_command": manual,
         return {"status": "error", "error": str(e)[:500],
                 "manual_command": manual,
                 "secs": round(time.time() - t0, 1)}
@@ -1160,6 +1159,7 @@ def run_deepswe(server, args) -> dict:
                 "secs": round(time.time() - t0, 1)}
     except Exception as e:
         return {"status": "error", "error": str(e)[:500],
+                "manual_command": manual,
                 "secs": round(time.time() - t0, 1)}
 
 
