@@ -710,7 +710,7 @@ class StrataServer:
         if not image:
             raise SystemExit(
                 "cannot pick a Strata Docker image for this GPU — pass "
-                "--strata-image (e. g. 0.2.20-cuda13, 0.2.20-cuda12, "
+                "--strata-image (e.g. 0.2.20-cuda13, 0.2.20-cuda12, "
                 "0.2.20-rocm-gfx1200; see "
                 "https://github.com/Niko1221/Strata/blob/main/docs/DOCKER.md)")
         model_dir = model_dir.resolve()
